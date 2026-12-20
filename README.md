@@ -47,6 +47,7 @@ Remotion motion graphics, and the 双稿法 (dual-draft script) workflow.**
 | [**代码动效视频 Code Motion Video**](skills/code-motion-video.md) | 纯代码生成动效讲解 / 发布片：定时文稿排练、代码画卡片图标连线、配乐卡点、节奏复盘，成片 + 源码双份交付。改一个字不用整条重生成，不烧视频生成额度 | Remotion, motion graphics, code-made video, AI agent skill |
 | [**视频复刻 Replica Video**](skills/replica-video.md) | 把参考视频一比一复刻练手感：解析原片、逐秒对照、真实图标扣原图、原音轨先行卡点、分段验收、按完整度自评。先复刻，再原创，最后做精 | video replica, 复刻, frame-by-frame, video editing |
 | [**自拍 Vlog 提示词 Selfie Vlog Prompt**](skills/selfie-vlog-prompt.md) | 真人自拍 Vlog 视频提示词八段骨架：规格头、一句话剧情、人物首帧锁定、服装、场景光线、逐秒微动作、声音分层、负面提示词。拆结构不搬原文，迷糊时拉下来照填 | selfie vlog, 自拍Vlog, video prompt, 真人视频提示词 |
+| [**语音操电脑 Voice Computer Control**](skills/voice-computer-control.md) | 意向层操电脑六段骨架：按住说话下意图、屏幕上下文、规划分两档、后台执行、安全门与叫停、Guide/Dry-run/执行三模式。人管目的机器管手，学骨架不盲装 | voice computer control, computer use agent, 语音操电脑, desktop agent |
 
 ## 🔗 这四件怎么配合 · Workflow
 
@@ -92,7 +93,8 @@ flowchart LR
 `AI agent skill` · `video editing` · `Remotion` · `explainer video` · `双稿法` ·
 `dual-draft script` · `motion graphics` · `talking-head video` · `口播讲解视频` ·
 `代码动效视频` · `视频复刻` · `分镜表` · `AI 智能体技能` · `技能模板库` ·
-`selfie vlog` · `自拍Vlog` · `video prompt` · `真人视频提示词`
+`selfie vlog` · `自拍Vlog` · `video prompt` · `真人视频提示词` ·
+`voice computer control` · `computer use agent` · `语音操电脑` · `desktop agent`
 
 ---
 
