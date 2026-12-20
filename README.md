@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.png" alt="Skill Template Library — 技能模板库 · AI Agent Skills for Explainer Video & Video Editing" width="100%"></p>
+
 <div align="center">
 
 # 🎬 Skill Template Library
